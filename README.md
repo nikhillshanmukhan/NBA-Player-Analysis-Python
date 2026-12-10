@@ -17,10 +17,10 @@ A Python and Jupyter Notebook project exploring player demographics, team repres
 - `README.md` — project overview and findings.
 
 ## Technology
-- Python 3
-- Jupyter Notebook
+- Python 3 and Jupyter Notebook
 - pandas and NumPy
 - Matplotlib and Seaborn
+- openpyxl for Excel data access
 
 Install the main dependencies:
 
@@ -36,10 +36,10 @@ python -m pip install pandas numpy matplotlib seaborn openpyxl notebook
 5. Run the cells in order.
 
 ## Methodology note
-The notebook and existing project notes describe data cleaning and salary analysis. In particular, the original README mentions replacing inconsistent height values with random values. Random replacement can distort statistical conclusions; treat any analysis involving that field cautiously and consider a documented, reproducible imputation method before using the results.
+The existing project notes mention replacing inconsistent height values with random values. Random replacement can distort statistical conclusions; treat any analysis involving that field cautiously and consider a documented, reproducible imputation method before using the results.
 
 ## Results
-The existing project README reports descriptive findings and visualizations for its dataset. These are dataset-specific exploratory results, not current NBA statistics.
+The existing project report includes descriptive findings and visualizations for its dataset. These are dataset-specific exploratory results, not current NBA statistics.
 
 ## License
 No license is currently specified.
